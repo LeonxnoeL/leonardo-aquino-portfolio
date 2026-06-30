@@ -774,6 +774,32 @@ section {
     filter: drop-shadow(0 0 6px rgba(127, 255, 212, .5));
 }
 
+.resume-download {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-top: 70px;
+}
+
+.resume-text {
+
+    color: #bdbdbd;
+
+    font-family: 'Rajdhani', sans-serif;
+
+    font-size: 1.15rem;
+
+    letter-spacing: 1px;
+
+    text-align: center;
+}
+
 @keyframes pulse {
 
     0% {
